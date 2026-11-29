@@ -126,3 +126,29 @@ make_release.bat
 
 **همکاری:** Issue و Pull Request خوش‌آمدند. لطفاً دایره‌های تم را سالم نگه دارید و
 تله‌متری/اتصال شبکه اضافه نکنید.
+
+## Screenshots / اسکرین‌شات‌ها
+
+**Main window** — دسته‌ی RGB و رابط انگلیسی
+
+![SYREX SIMULATE main window](shots%20%281%29.jpg)
+
+**Settings** — چراغ دور دسته و نوار ARGB، زبان، بازیکنان
+
+![SYREX SIMULATE settings – edge light and ARGB bar](shots%20%282%29.jpg)
+
+**Settings** — بازیکنان، deadzone و دکمه‌ی INSTALL DRIVER
+
+![SYREX SIMULATE settings – players and driver](shots%20%283%29.jpg)
+
+**چهار بازیکن** — دسته‌ها شمارش‌شده و همه پنل‌ها یکی
+
+![SYREX SIMULATE four players](shots%20%284%29.jpg)
+
+**سه بازیکن** — چیدمان اختصاصی با یک دسته‌ی بزرگ
+
+![SYREX SIMULATE three players](shots%20%285%29.jpg)
+
+**دو بازیکن** — حالت ۲ نفره
+
+![SYREX SIMULATE two players](shots%20%286%29.jpg)
