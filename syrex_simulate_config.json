@@ -1,0 +1,428 @@
+{
+  "slots": [
+    {
+      "device": 1,
+      "pad_key": null,
+      "deadzone": 0.08,
+      "enabled": true,
+      "map": {
+        "LX": {
+          "type": "axis",
+          "index": 0,
+          "invert": false
+        },
+        "LY": {
+          "type": "axis",
+          "index": 1,
+          "invert": false
+        },
+        "RX": {
+          "type": "axis",
+          "index": 2,
+          "invert": false
+        },
+        "RY": {
+          "type": "axis",
+          "index": 3,
+          "invert": false
+        },
+        "LT": {
+          "type": "button",
+          "index": 6
+        },
+        "RT": {
+          "type": "button",
+          "index": 7
+        },
+        "LB": {
+          "type": "button",
+          "index": 4
+        },
+        "RB": {
+          "type": "button",
+          "index": 5
+        },
+        "Y": {
+          "type": "button",
+          "index": 0
+        },
+        "B": {
+          "type": "button",
+          "index": 1
+        },
+        "A": {
+          "type": "button",
+          "index": 2
+        },
+        "X": {
+          "type": "button",
+          "index": 3
+        },
+        "UP": {
+          "type": "hat",
+          "dir": "up"
+        },
+        "DOWN": {
+          "type": "hat",
+          "dir": "down"
+        },
+        "LEFT": {
+          "type": "hat",
+          "dir": "left"
+        },
+        "RIGHT": {
+          "type": "hat",
+          "dir": "right"
+        },
+        "START": {
+          "type": "button",
+          "index": 9
+        },
+        "BACK": {
+          "type": "button",
+          "index": 8
+        },
+        "L3": {
+          "type": "button",
+          "index": 10
+        },
+        "R3": {
+          "type": "button",
+          "index": 11
+        },
+        "GUIDE": null
+      }
+    },
+    {
+      "device": 1,
+      "pad_key": null,
+      "deadzone": 0.08,
+      "enabled": true,
+      "map": {
+        "LX": {
+          "type": "axis",
+          "index": 0,
+          "invert": false
+        },
+        "LY": {
+          "type": "axis",
+          "index": 1,
+          "invert": false
+        },
+        "RX": {
+          "type": "axis",
+          "index": 2,
+          "invert": false
+        },
+        "RY": {
+          "type": "axis",
+          "index": 3,
+          "invert": false
+        },
+        "LT": {
+          "type": "button",
+          "index": 6
+        },
+        "RT": {
+          "type": "button",
+          "index": 7
+        },
+        "LB": {
+          "type": "button",
+          "index": 4
+        },
+        "RB": {
+          "type": "button",
+          "index": 5
+        },
+        "Y": {
+          "type": "button",
+          "index": 0
+        },
+        "B": {
+          "type": "button",
+          "index": 1
+        },
+        "A": {
+          "type": "button",
+          "index": 2
+        },
+        "X": {
+          "type": "button",
+          "index": 3
+        },
+        "UP": {
+          "type": "hat",
+          "dir": "up"
+        },
+        "DOWN": {
+          "type": "hat",
+          "dir": "down"
+        },
+        "LEFT": {
+          "type": "hat",
+          "dir": "left"
+        },
+        "RIGHT": {
+          "type": "hat",
+          "dir": "right"
+        },
+        "START": {
+          "type": "button",
+          "index": 9
+        },
+        "BACK": {
+          "type": "button",
+          "index": 8
+        },
+        "L3": {
+          "type": "button",
+          "index": 10
+        },
+        "R3": {
+          "type": "button",
+          "index": 11
+        },
+        "GUIDE": null
+      }
+    },
+    {
+      "device": 2,
+      "pad_key": null,
+      "deadzone": 0.08,
+      "enabled": true,
+      "map": {
+        "LX": {
+          "type": "axis",
+          "index": 0,
+          "invert": false
+        },
+        "LY": {
+          "type": "axis",
+          "index": 1,
+          "invert": false
+        },
+        "RX": {
+          "type": "axis",
+          "index": 2,
+          "invert": false
+        },
+        "RY": {
+          "type": "axis",
+          "index": 3,
+          "invert": false
+        },
+        "LT": {
+          "type": "button",
+          "index": 6
+        },
+        "RT": {
+          "type": "button",
+          "index": 7
+        },
+        "LB": {
+          "type": "button",
+          "index": 4
+        },
+        "RB": {
+          "type": "button",
+          "index": 5
+        },
+        "Y": {
+          "type": "button",
+          "index": 0
+        },
+        "B": {
+          "type": "button",
+          "index": 1
+        },
+        "A": {
+          "type": "button",
+          "index": 2
+        },
+        "X": {
+          "type": "button",
+          "index": 3
+        },
+        "UP": {
+          "type": "hat",
+          "dir": "up"
+        },
+        "DOWN": {
+          "type": "hat",
+          "dir": "down"
+        },
+        "LEFT": {
+          "type": "hat",
+          "dir": "left"
+        },
+        "RIGHT": {
+          "type": "hat",
+          "dir": "right"
+        },
+        "START": {
+          "type": "button",
+          "index": 9
+        },
+        "BACK": {
+          "type": "button",
+          "index": 8
+        },
+        "L3": {
+          "type": "button",
+          "index": 10
+        },
+        "R3": {
+          "type": "button",
+          "index": 11
+        },
+        "GUIDE": null
+      }
+    },
+    {
+      "device": 3,
+      "pad_key": null,
+      "deadzone": 0.08,
+      "enabled": true,
+      "map": {
+        "LX": {
+          "type": "axis",
+          "index": 0,
+          "invert": false
+        },
+        "LY": {
+          "type": "axis",
+          "index": 1,
+          "invert": false
+        },
+        "RX": {
+          "type": "axis",
+          "index": 2,
+          "invert": false
+        },
+        "RY": {
+          "type": "axis",
+          "index": 3,
+          "invert": false
+        },
+        "LT": {
+          "type": "button",
+          "index": 6
+        },
+        "RT": {
+          "type": "button",
+          "index": 7
+        },
+        "LB": {
+          "type": "button",
+          "index": 4
+        },
+        "RB": {
+          "type": "button",
+          "index": 5
+        },
+        "Y": {
+          "type": "button",
+          "index": 0
+        },
+        "B": {
+          "type": "button",
+          "index": 1
+        },
+        "A": {
+          "type": "button",
+          "index": 2
+        },
+        "X": {
+          "type": "button",
+          "index": 3
+        },
+        "UP": {
+          "type": "hat",
+          "dir": "up"
+        },
+        "DOWN": {
+          "type": "hat",
+          "dir": "down"
+        },
+        "LEFT": {
+          "type": "hat",
+          "dir": "left"
+        },
+        "RIGHT": {
+          "type": "hat",
+          "dir": "right"
+        },
+        "START": {
+          "type": "button",
+          "index": 9
+        },
+        "BACK": {
+          "type": "button",
+          "index": 8
+        },
+        "L3": {
+          "type": "button",
+          "index": 10
+        },
+        "R3": {
+          "type": "button",
+          "index": 11
+        },
+        "GUIDE": null
+      }
+    }
+  ],
+  "max_slots": 4,
+  "count_set": true,
+  "lang": "en",
+  "mode": "light",
+  "preset": "Wine Red",
+  "pad_color": "#ffffff",
+  "theme_ver": 2,
+  "show_labels": true,
+  "slashes": true,
+  "monitor": false,
+  "edge": {
+    "on": true,
+    "style": "rainbow",
+    "speed": 50,
+    "width": 8,
+    "color": "#7CFF00"
+  },
+  "bar": {
+    "on": true,
+    "effect": "rainbow",
+    "speed": 50,
+    "brightness": 80,
+    "color": "#7CFF00",
+    "pos": "bottom"
+  },
+  "cfg_ver": 2,
+  "themes": {
+    "dark": {
+      "bg": "#140e0e",
+      "panel": "#1e1816",
+      "surface": "#24201c",
+      "accent": "#e0143c",
+      "accent_txt": "#e499a4",
+      "text": "#e8ece4",
+      "text_dim": "#93928d",
+      "line": "#5c1622",
+      "line_soft": "#3b171b",
+      "glow": "#ff2a52"
+    },
+    "light": {
+      "bg": "#f3edea",
+      "panel": "#ffffff",
+      "surface": "#f6f1ee",
+      "accent": "#8a0c25",
+      "accent_txt": "#5e0819",
+      "text": "#1b211c",
+      "text_dim": "#565a57",
+      "line": "#ca919c",
+      "line_soft": "#e5c9cf",
+      "glow": "#ff2a52"
+    }
+  }
+}

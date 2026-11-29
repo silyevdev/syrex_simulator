@@ -1,0 +1,6 @@
+# Reference only - build.bat installs these itself and does not read this file.
+# PySide6 6.12 = the LAST Qt that runs on Windows 10 - keep this pin.
+PySide6==6.12.*
+pygame          # build.bat falls back to pygame-ce when no wheel exists
+vgamepad
+pyinstaller>=6,<7

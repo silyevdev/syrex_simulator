@@ -1,0 +1,22 @@
+# build artifacts
+.venv/
+build/
+dist/
+installer_out/
+*.egg-info/
+
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# runtime files (the app writes these next to the exe)
+syrex_log.txt
+*.log
